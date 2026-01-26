@@ -1,0 +1,51 @@
+{
+  "name": "saas-architect-ai-vercel",
+  "version": "2.0.0",
+  "description": "منصة ذكية لبناء تطبيقات SaaS تلقائياً - نسخة Vercel الآمنة",
+  "type": "module",
+  "private": false,
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "saas",
+    "code-generation",
+    "ai",
+    "gemini",
+    "automation",
+    "react",
+    "typescript",
+    "platform-builder",
+    "vercel"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "vercel-build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-syntax-highlighter": "^16.1.0",
+    "jszip": "^3.10.1",
+    "file-saver": "^2.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.6",
+    "@types/react-dom": "^19.0.3",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "@types/file-saver": "^2.0.7",
+    "@vercel/node": "^3.0.0",
+    "@google/genai": "^1.38.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.20"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
